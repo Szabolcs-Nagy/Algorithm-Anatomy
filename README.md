@@ -20,25 +20,23 @@ A Jetpack Compose demo app that shows practical Big O examples:
 ./gradlew testDebugUnitTest
 ```
 
-## Run the app
-
-Open the project in Android Studio and run the `app` configuration on an emulator or device.
-
+---
 
 📊 Common Complexities at a Glance
-Notation Name Resource Growth Example Logic
-$O(1)$ConstantNoneAccessing an array index$O(\log n)$LogarithmicVery LowBinary Search$O(n)$LinearProportionalFor-loop over a list$O(n \log n)$LinearithmicModerateMerge Sort / Quick Sort$O(n^2)$QuadraticHighNested loops (Bubble Sort)$O(2^n)$ExponentialExtremeRecursive Fibonacci
 
-Notation	Name	Resource Growth	Example Logic
+Notation - Name - Resource Growth - Example Logic
 
-O(1)-----	Constant	None	Accessing an array index
+O(1) - Constant - None - Accessing an array index
 
-O(logn) - Logarithmic	Very Low	Binary Search
+O(logn) - Logarithmic - Very Low - Binary Search
 
-O(n)----	Linear	Proportional	For-loop over a list
+O(n) - Linear - Proportional - For-loop over a list
 
-O(nlogn)	Linearithmic	Moderate	Merge Sort / Quick Sort
+O(nlogn) - Linearithmic - Moderate - Merge Sort / Quick Sort
 
-O(n2)	Quadratic	High	Nested loops (Bubble Sort)
+O(n2) - Quadratic - High - Nested loops (Bubble Sort)
 
-O(2n)	Exponential	Extreme	Recursive Fibonacci	
+O(2n) - Exponential - Extreme - Recursive Fibonacci	
+
+---
+
